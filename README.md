@@ -244,9 +244,7 @@
 </table>
 
 ### ***Quan trọng nhất***
-
 > **6 trụ cột không phải “6 checklist riêng lẻ” mà là 6 lực kéo ngược nhau:**
-
 - tăng Security → tăng Cost
 - tăng Performance → tăng Cost
 - tăng Reliability → tăng Complexity
